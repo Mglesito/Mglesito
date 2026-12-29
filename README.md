@@ -37,11 +37,11 @@ I believe every project is an opportunity to learn something new and become a be
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=html,css,php,python,java,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,php,java&theme=dark" />
 
 **Frameworks & Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
 
 **Tools & Environment**
 
