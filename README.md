@@ -25,8 +25,6 @@ I believe every project is an opportunity to learn something new and become a be
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mglesito&show_icons=true&theme=dracula&hide_border=true&bg_color=282a36&title_color=bd93f9&icon_color=ff79c6&text_color=f8f8f2" width="95%" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mglesito&theme=dracula&hide_border=true&background=282a36&ring=bd93f9&fire=ff79c6&currStreakLabel=8be9fd" width="95%" />
 
 </div>
