@@ -57,14 +57,6 @@ A library management system designed to modernize and organize the management of
 
 [View repository](https://github.com/Mglesito/Nexus_Biblioteca)
 
-### SEMG — Sistema Escolar Melhorando a Gestão
-
-**Java · Arduino · NFC · MariaDB**
-
-A school access control system that uses NFC technology to register student entries and exits, integrating hardware, software and a database to improve school management.
-
-[Explore my GitHub](https://github.com/Mglesito)
-
 ---
 
 ## `$ ./connect.sh`
