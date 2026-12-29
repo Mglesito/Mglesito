@@ -1,239 +1,92 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=282a36&height=3"/>
+# Hello, World! I'm Miguel Simões Oliveira
 
-<br/>
-
-<!-- HELLO WORLD -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1500&color=BD93F9&center=true&vCenter=true&width=600&height=55&lines=Hello%2C+World!+%F0%9F%91%8B" />
-
-<br/><br/>
-
-<!-- WHO AM I -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=8BE9FD&center=true&vCenter=true&width=650&height=45&lines=I'm+Miguel+Sim%C3%B5es+Oliveira." />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=FF79C6&center=true&vCenter=true&width=650&height=35&lines=IT+Student;Aspiring+Software+Engineer;Full-Stack+Development+Enthusiast"/>
-
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=BD93F9&center=true&vCenter=true&width=500&height=35&lines=IT+Student;Aspiring+Software+Engineer;Full-Stack+Development+Enthusiast"/>
 
 </div>
 
 ---
 
-## `root@miguel:~$ git status`
-
-<div align="center">
-
-<!-- GITHUB OVERVIEW -->
-
-<a href="https://github.com/Mglesito">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mglesito&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true"/>
-</a>
-
-<a href="https://github.com/Mglesito">
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Mglesito&theme=dracula&hide_border=true"/>
-</a>
-
-<br/><br/>
-
-<!-- MOST USED LANGUAGES -->
-
-<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mglesito&layout=compact&theme=dracula&hide_border=true&langs_count=8"/>
-
-<br/><br/>
-
-<!-- CONTRIBUTION GRAPH -->
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mglesito&bg_color=282a36&color=bd93f9&line=ff79c6&point=8be9fd&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Graph"/>
-
-</div>
-
----
-
-## `root@miguel:~$ cat about-me.txt`
-
-<div align="center">
+## `$ whoami`
 
 I'm passionate about technology and software development, always looking for opportunities to learn, experiment and turn ideas into practical solutions.
 
-I enjoy understanding how things work, exploring different technologies and building applications that solve real problems.
+I enjoy understanding how things work, exploring different technologies and developing applications that solve real-world problems.
 
-My interests are mainly focused on **Full-Stack Development**, software engineering and database systems. I value continuous learning, logical thinking and the process of improving something step by step.
+My interests are mainly focused on **Full-Stack Development**, **software engineering** and **database systems**. I appreciate logical thinking, creativity and the challenge of transforming an idea into something functional.
 
-I believe technology is not just about writing code, but about understanding problems and finding better ways to solve them.
+I believe every project is an opportunity to learn something new and become a better developer.
 
-<br/>
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1200&color=BD93F9&center=true&vCenter=true&width=550&height=30&lines=Curiosity+drives+innovation.;Learning+never+stops.;Building+one+commit+at+a+time."/>
+## `$ git status`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Mglesito&show_icons=true&theme=dracula&hide_border=true&bg_color=282a36&title_color=bd93f9&icon_color=ff79c6&text_color=f8f8f2" width="95%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mglesito&theme=dracula&hide_border=true&background=282a36&ring=bd93f9&fire=ff79c6&currStreakLabel=8be9fd" width="95%" />
 
 </div>
 
 ---
 
-## `root@miguel:~$ ls ./tech-stack`
+## `$ ls ./tech-stack`
 
-<div align="center">
+**Languages**
 
-<!-- LANGUAGES WINDOW -->
+<img src="https://skillicons.dev/icons?i=html,css,php,python,java,js&theme=dark" />
 
-<table>
-<tr>
-<td>
+**Frameworks & Databases**
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
 
-<img src="https://img.shields.io/badge/●%20●%20●-282a36?style=flat-square&label=languages&labelColor=282a36&color=282a36"/>
+**Tools & Environment**
 
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,php,python,java,js&theme=dark"/>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<!-- FRAMEWORKS AND DATABASE WINDOW -->
-
-<table>
-<tr>
-<td>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/●%20●%20●-282a36?style=flat-square&label=frameworks%20%26%20database&labelColor=282a36&color=282a36"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=codeigniter,mysql,sqlite&theme=dark"/>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<!-- TOOLS WINDOW -->
-
-<table>
-<tr>
-<td>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/●%20●%20●-282a36?style=flat-square&label=tools%20%26%20environment&labelColor=282a36&color=282a36"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&theme=dark"/>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-</div>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&theme=dark" />
 
 ---
 
-## `root@miguel:~$ ls ./projects`
-
-<div align="center">
-
-<table>
-<tr>
-
-<!-- PROJECT 01 -->
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT_01-282a36?style=for-the-badge&logo=github&logoColor=bd93f9"/>
-
-<br/><br/>
+## `$ ls ./projects`
 
 ### Nexus Biblioteca
 
-<img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+**PHP · CodeIgniter · MySQL**
 
-A library management system designed to organize the collection, readers, loans and administrative processes through a centralized web application.
+A library management system designed to modernize and organize the management of books, users and lending processes through a centralized digital platform.
 
-<br/>
+[View repository](https://github.com/Mglesito/Nexus_Biblioteca)
 
-<a href="https://github.com/Mglesito/Nexus_Biblioteca">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-282a36?style=for-the-badge&logo=github&logoColor=bd93f9"/>
-</a>
+### SEMG — Sistema Escolar Melhorando a Gestão
 
-</div>
+**Java · Arduino · NFC · MariaDB**
 
-</td>
+A school access control system that uses NFC technology to register student entries and exits, integrating hardware, software and a database to improve school management.
 
-<!-- PROJECT 02 -->
-
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT_02-282a36?style=for-the-badge&logo=github&logoColor=8be9fd"/>
-
-<br/><br/>
-
-### SEMG
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
-
-A school management and access control system using NFC technology to register student entries and exits and improve communication with guardians.
-
-<br/>
-
-<a href="https://github.com/Mglesito">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-282a36?style=for-the-badge&logo=github&logoColor=8be9fd"/>
-</a>
-
-</div>
-
-</td>
-
-</tr>
-</table>
-
-</div>
+[Explore my GitHub](https://github.com/Mglesito)
 
 ---
 
-## `root@miguel:~$ cat contact.txt`
+## `$ ./connect.sh`
 
 <div align="center">
 
 <a href="https://github.com/Mglesito">
 <img src="https://img.shields.io/badge/GitHub-282a36?style=for-the-badge&logo=github&logoColor=bd93f9"/>
 </a>
-
 <a href="SEU_LINKEDIN">
 <img src="https://img.shields.io/badge/LinkedIn-282a36?style=for-the-badge&logo=linkedin&logoColor=8be9fd"/>
 </a>
-
 <a href="mailto:SEU_EMAIL">
 <img src="https://img.shields.io/badge/Email-282a36?style=for-the-badge&logo=gmail&logoColor=ff79c6"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1200&color=FF79C6&center=true&vCenter=true&width=500&height=30&lines=Thanks+for+visiting+my+profile!;See+you+in+the+next+commit+%E2%9C%A8"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=BD93F9&center=true&vCenter=true&width=400&height=30&lines=Thanks+for+visiting!;See+you+in+the+next+commit."/>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=282a36&height=3"/>
+<sub>Made with curiosity and code.</sub>
 
 </div>
